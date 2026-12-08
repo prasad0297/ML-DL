@@ -1,0 +1,244 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMypiRRcdQctSB+8/04S+3z",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/prasad0297/ML-DL/blob/main/week1.1\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "LMgXWsfaSxvs",
+        "outputId": "d3f93936-77d9-4281-a9d2-284031bad40a"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Welcome to Machine Learning and Deep Laboratory\n",
+            "Course Code: 23EC9203\n",
+            "Department: Electronics and Communication Engineering\n",
+            " This is my First Python Program\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"Welcome to Machine Learning and Deep Laboratory\")\n",
+        "print(\"Course Code: 23EC9203\")\n",
+        "print(\"Department: Electronics and Communication Engineering\")\n",
+        "print(\" This is my First Python Program\")\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# This is my first Python program\n",
+        "\n",
+        "print(\"Hello friends\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "p4J7r9STT4rK",
+        "outputId": "b061e40f-6892-4350-9ffb-958bef4e55f0"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello friends\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Store the student's name\n",
+        "name = \"Prasad\"\n",
+        "\n",
+        "# Store the student's age\n",
+        "age = 20\n",
+        "\n",
+        "# Store the student's percentage\n",
+        "percentage = 90.5\n",
+        "\n",
+        "# Print the student's details\n",
+        "print(name)\n",
+        "print(age)\n",
+        "print(percentage)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "XGQb4DBtUGWu",
+        "outputId": "d79f6adc-3edc-4834-ad9e-a3baedd70b10"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Prasad\n",
+            "20\n",
+            "90.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Store the student's name (String data type)\n",
+        "student_name = \"Prasad\"\n",
+        "\n",
+        "# Store the student's age (Integer data type)\n",
+        "age = 20\n",
+        "\n",
+        "# Store the student's percentage (Float data type)\n",
+        "percentage = 90.5\n",
+        "\n",
+        "# Store whether the person is a student (Boolean data type)\n",
+        "is_student = True\n",
+        "\n",
+        "# Print the student's details\n",
+        "print(\"Student Name:\", student_name)\n",
+        "print(\"Age:\", age)\n",
+        "print(\"Percentage:\", percentage)\n",
+        "print(\"Is Student:\", is_student)\n",
+        "\n",
+        "# Print the data types of each variable\n",
+        "print(type(student_name))  # Output: <class 'str'>\n",
+        "print(type(age))           # Output: <class 'int'>\n",
+        "print(type(percentage))    # Output: <class 'float'>\n",
+        "print(type(is_student))    # Output: <class 'bool'>"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Az0IGr5EU9Zt",
+        "outputId": "0e3a614e-67fc-4bb4-fc07-f71fed0c60b8"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Student Name: Prasad\n",
+            "Age: 20\n",
+            "Percentage: 90.5\n",
+            "Is Student: True\n",
+            "<class 'str'>\n",
+            "<class 'int'>\n",
+            "<class 'float'>\n",
+            "<class 'bool'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get the student's name from the user\n",
+        "name = input(\"Enter your name: \")\n",
+        "\n",
+        "# Get the student's roll number from the user\n",
+        "roll_no = input(\"Enter your roll number: \")\n",
+        "\n",
+        "# Display the student's name\n",
+        "print(\"Student Name:\", name)\n",
+        "\n",
+        "# Display the student's roll number\n",
+        "print(\"Roll Number:\", roll_no)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "F_GJhUasV_lm",
+        "outputId": "82456dfb-3c78-4bb1-e9ce-543a6d7691d3"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your name: prasad\n",
+            "Enter your roll number: 19\n",
+            "Student Name: prasad\n",
+            "Roll Number: 19\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get the first number from the user and convert it into an integer\n",
+        "a = int(input(\"Enter first number: \"))\n",
+        "\n",
+        "# Get the second number from the user and convert it into an integer\n",
+        "b = int(input(\"Enter second number: \"))\n",
+        "\n",
+        "# Add the two numbers and store the result in total\n",
+        "total = a + b\n",
+        "\n",
+        "# Display the sum of the two numbers\n",
+        "print(\"Sum:\", total)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "DIBDo9bMWsAW",
+        "outputId": "85d4d5b3-161c-4c45-b2b6-6f5ad4ca9499"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 5\n",
+            "Enter second number: 7\n",
+            "Sum: 12\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
