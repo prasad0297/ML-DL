@@ -1,0 +1,257 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyO7SbdoLmnsnPFBjoFnI9/I",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/prasad0297/ML-DL/blob/main/week1.2\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get the first number from the user and convert it into a float\n",
+        "a = float(input(\"Enter first number: \"))\n",
+        "\n",
+        "# Get the second number from the user and convert it into a float\n",
+        "b = float(input(\"Enter second number: \"))\n",
+        "\n",
+        "# Display the addition of two numbers\n",
+        "print(\"Addition:\", a + b)\n",
+        "\n",
+        "# Display the subtraction of two numbers\n",
+        "print(\"Subtraction:\", a - b)\n",
+        "\n",
+        "# Display the multiplication of two numbers\n",
+        "print(\"Multiplication:\", a * b)\n",
+        "\n",
+        "# Check whether the second number is not zero\n",
+        "if b != 0:\n",
+        "    # Perform division if the second number is not zero\n",
+        "    print(\"Division:\", a / b)\n",
+        "\n",
+        "else:\n",
+        "    # Display a message if the second number is zero\n",
+        "    print(\"Division is not possible because the second number is zero.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "DKIL8YaKZcmZ",
+        "outputId": "62c8e7f9-8012-4f9a-f711-8838d3d66d8c"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 5\n",
+            "Enter second number: 10\n",
+            "Addition: 15.0\n",
+            "Subtraction: -5.0\n",
+            "Multiplication: 50.0\n",
+            "Division: 0.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get marks in Subject 1 from the user and convert them into float\n",
+        "m1 = float(input(\"Enter marks in Subject 1: \"))\n",
+        "\n",
+        "# Get marks in Subject 2 from the user and convert them into float\n",
+        "m2 = float(input(\"Enter marks in Subject 2: \"))\n",
+        "\n",
+        "# Get marks in Subject 3 from the user and convert them into float\n",
+        "m3 = float(input(\"Enter marks in Subject 3: \"))\n",
+        "\n",
+        "# Calculate the average marks of three subjects\n",
+        "average = (m1 + m2 + m3) / 3\n",
+        "\n",
+        "# Display the average marks\n",
+        "print(\"Average Marks:\", average)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "RWFG69D1Z2Lw",
+        "outputId": "6754f36d-7927-4773-ece7-f1abf148ab4c"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter marks in Subject 1: 40\n",
+            "Enter marks in Subject 2: 50\n",
+            "Enter marks in Subject 3: 20\n",
+            "Average Marks: 36.666666666666664\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get voltage from the user and convert it into float\n",
+        "voltage = float(input(\"Enter voltage in volts: \"))\n",
+        "\n",
+        "# Get current from the user and convert it into float\n",
+        "current = float(input(\"Enter current in amperes: \"))\n",
+        "\n",
+        "# Calculate electrical power using the formula P = V × I\n",
+        "power = voltage * current\n",
+        "\n",
+        "# Display the voltage in volts\n",
+        "print(\"Voltage:\", voltage, \"V\")\n",
+        "\n",
+        "# Display the current in amperes\n",
+        "print(\"Current:\", current, \"A\")\n",
+        "\n",
+        "# Display the electrical power in watts\n",
+        "print(\"Electrical Power:\", power, \"W\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "h838yJgsaHyG",
+        "outputId": "f9475140-5d96-4b6c-fdcb-a6b7e2c8c4bd"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter voltage in volts: 30\n",
+            "Enter current in amperes: 2\n",
+            "Voltage: 30.0 V\n",
+            "Current: 2.0 A\n",
+            "Electrical Power: 60.0 W\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get the first temperature reading from the user\n",
+        "t1 = float(input(\"Enter first temperature reading: \"))\n",
+        "\n",
+        "# Get the second temperature reading from the user\n",
+        "t2 = float(input(\"Enter second temperature reading: \"))\n",
+        "\n",
+        "# Get the third temperature reading from the user\n",
+        "t3 = float(input(\"Enter third temperature reading: \"))\n",
+        "\n",
+        "# Calculate the average temperature of three readings\n",
+        "average_temperature = (t1 + t2 + t3) / 3\n",
+        "\n",
+        "# Display all three temperature readings\n",
+        "print(\"Temperature Readings:\", t1, t2, t3)\n",
+        "\n",
+        "# Display the average temperature in Celsius\n",
+        "print(\"Average Temperature:\", average_temperature, \"°C\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rpKWBvjzagiV",
+        "outputId": "57a904dc-de98-4393-b409-64f9047c9c2e"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first temperature reading: 20\n",
+            "Enter second temperature reading: 27\n",
+            "Enter third temperature reading: 35\n",
+            "Temperature Readings: 20.0 27.0 35.0\n",
+            "Average Temperature: 27.333333333333332 °C\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Get the student's name from the user\n",
+        "name = input(\"Enter your name: \")\n",
+        "\n",
+        "# Get the student's roll number from the user\n",
+        "roll_no = input(\"Enter your roll number: \")\n",
+        "\n",
+        "# Get the student's branch from the user\n",
+        "branch = input(\"Enter your branch: \")\n",
+        "\n",
+        "# Get the student's section from the user\n",
+        "section = input(\"Enter your section: \")\n",
+        "\n",
+        "# Display the student's name\n",
+        "print(\"Student Name:\", name)\n",
+        "\n",
+        "# Display the student's roll number\n",
+        "print(\"Roll Number:\", roll_no)\n",
+        "\n",
+        "# Display the student's branch\n",
+        "print(\"Branch:\", branch)\n",
+        "\n",
+        "# Display the student's section\n",
+        "print(\"Section:\", section)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "9pyGHQNxatE3",
+        "outputId": "193fe765-0fbe-41b0-96a2-2af7800442e8"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your name: prasad\n",
+            "Enter your roll number: 19\n",
+            "Enter your branch: ece\n",
+            "Enter your section: a\n",
+            "Student Name: prasad\n",
+            "Roll Number: 19\n",
+            "Branch: ece\n",
+            "Section: a\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
